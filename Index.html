@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Angel Veronika Siahaan | Professional Interpreter & Translator</title>
+    <style>
+        :root {
+            --primary-navy: #0f172a;
+            --accent-blue: #2563eb;
+            --soft-slate: #f1f5f9;
+            --text-dark: #1e293b;
+            --text-muted: #475569;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--soft-slate);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        /* Header: Professional Interpreter Booth Environment */
+        .hero {
+            background: linear-gradient(rgba(15, 23, 42, 0.75), rgba(15, 23, 42, 0.75)), 
+                        url('https://images.unsplash.com/photo-1588196749597-9ff075ee6b5b?q=80&w=1500') no-repeat center center;
+            background-size: cover;
+            height: 500px;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin: 0;
+            font-weight: 700;
+            letter-spacing: -1px;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            margin-top: 20px;
+            letter-spacing: 5px;
+            text-transform: uppercase;
+            opacity: 0.9;
+            border-top: 1px solid rgba(255,255,255,0.2);
+            border-bottom: 1px solid rgba(255,255,255,0.2);
+            padding: 10px 30px;
+        }
+
+        /* Main Content Grid */
+        .container {
+            max-width: 1200px;
+            margin: -60px auto 60px;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            padding: 40px;
+            border-radius: 16px;
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            border: 1px solid #e2e8f0;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.15);
+        }
+
+        .card h3 {
+            color: var(--primary-navy);
+            font-size: 1.5rem;
+            margin-top: 0;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid var(--soft-slate);
+        }
+
+        .card p {
+            font-size: 1rem;
+            color: var(--text-muted);
+        }
+
+        /* Services List Styling */
+        .services-list {
+            padding-left: 20px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+
+        .services-list li {
+            margin-bottom: 8px;
+        }
+
+        /* Contact Buttons */
+        .contact-group {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin-top: auto;
+        }
+
+        .btn {
+            display: inline-block;
+            text-align: center;
+            padding: 14px;
+            background: var(--primary-navy);
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: background 0.2s;
+        }
+
+        .btn:hover {
+            background: var(--accent-blue);
+        }
+
+        .btn-ig { background: #d62976; }
+        .btn-ln { background: #0077b5; }
+
+        footer {
+            text-align: center;
+            padding: 50px 20px;
+            color: #94a3b8;
+            font-size: 0.85rem;
+            border-top: 1px solid #e2e8f0;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.2rem; }
+            .hero p { letter-spacing: 2px; font-size: 0.85rem; }
+            .hero { height: 400px; }
+            .container { margin-top: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="hero">
+        <h1>Angel Veronika Siahaan</h1> <p>Professional Interpreter & Translator</p> </header>
+
+    <main class="container">
+        
+        <div class="card">
+            <h3>👤 About Me</h3>
+            <p>I am a professional <strong>Interpreter and Translator</strong> specializing in English and Indonesian linguistic mediation. My mission is to facilitate seamless communication by providing accurate, real-time interpretation that captures both the literal meaning and the cultural nuances of every dialogue.</p>
+        </div>
+
+        <div class="card">
+            <h3>🌐 Services</h3>
+            <p>Providing high-quality linguistic solutions for diverse settings:</p>
+            <ul class="services-list">
+                <li>Consecutive Interpretation (Meetings/Interviews)</li>
+                <li>Liaison Interpretation (Field Visits)</li>
+                <li>Professional Document Translation</li>
+                <li>Cultural Mediation & Localization</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>✉️ Contact Me</h3>
+            <p>Ready to discuss your next multilingual project or event? Let's connect:</p>
+            <div class="contact-group">
+                <a href="https://www.linkedin.com/in/angel-veronika-siahaan-74661b345" target="_blank" class="btn btn-ln">LinkedIn Profile</a>
+                <a href="https://www.instagram.com/angel_vrk" target="_blank" class="btn btn-ig">Instagram @angel_vrk</a>
+                <a href="mailto:angelvr19@gmail.com" class="btn">Send an Email</a>
+            </div>
+        </div>
+
+    </main>
+
+    <footer>
+        &copy; 2026 Angel Veronika Siahaan. All rights reserved. </footer>
+
+</body>
+  </html>
